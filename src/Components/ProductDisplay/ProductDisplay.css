@@ -1,0 +1,245 @@
+/* Container */
+.productdisplay {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap;
+}
+
+/* Left Section - Desktop */
+.productdisplay-left {
+  display: flex;           /* row layout: thumbnails left, main image right */
+  gap: 20px;
+}
+
+/* Thumbnails Column */
+.productdisplay-img-list {
+  display: flex;
+  flex-direction: column;  /* vertical thumbnails */
+  gap: 10px;
+}
+
+.productdisplay-img-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.productdisplay-img-list img:hover {
+  transform: scale(1.1);
+  border-color: #007BFF;
+}
+
+/* Main Image */
+.productdisplay-img {
+  flex: 1;                 /* take remaining width */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.productdisplay-main-img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+/* Right Section */
+.productdisplay-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 250px;
+}
+
+.productdisplay-right h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+/* Stars & Reviews */
+.productdisplay-right-star {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.productdisplay-right-star p {
+  margin-left: 10px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Prices */
+.productdisplay-rigth-prices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.productdisplay-right-price-old {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.productdisplay-right-price-new {
+  font-weight: bold;
+  color: #E53935;
+  font-size: 20px;
+}
+
+/* Description */
+.productdisplay-right-description {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Size Selector */
+.productdisplay-right-size {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.productdisplay-right-size-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.productdisplay-right-size-option {
+  border: 1px solid #ccc;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.productdisplay-right-size-option:hover {
+  border-color: #007BFF;
+  color: #007BFF;
+}
+
+.productdisplay-right-size-option.selected {
+  background-color: #007BFF;
+  color: white;
+  border-color: #007BFF;
+}
+
+/* Add to Cart Button */
+button {
+  width: 150px;
+  padding: 10px 0;
+  background-color: #007BFF;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Category & Tags */
+.productdisplay-right-category {
+  font-size: 14px;
+  color: #777;
+}
+
+.productdisplay-right-category span {
+  font-weight: bold;
+}
+
+/* ----------------------- */
+/* Responsive Media Queries */
+/* ----------------------- */
+
+/* Tablets (width <= 1024px) */
+@media (max-width: 1024px) {
+  .productdisplay {
+    gap: 30px;
+    padding: 15px;
+  }
+  
+  .productdisplay-main-img {
+    max-width: 300px;
+  }
+  
+  .productdisplay-right h1 {
+    font-size: 24px;
+  }
+  
+  button {
+    width: 130px;
+  }
+}
+
+/* Mobile devices (width <= 768px) */
+@media (max-width: 768px) {
+  .productdisplay {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .productdisplay-left, .productdisplay-right {
+    width: 100%;
+  }
+
+  /* Main image above thumbnails */
+  .productdisplay-left {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .productdisplay-img-list {
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .productdisplay-img-list img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .productdisplay-main-img {
+    max-width: 90%;
+    margin-bottom: 10px;
+  }
+
+  .productdisplay-right h1 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .productdisplay-right-star {
+    justify-content: center;
+  }
+
+  .productdisplay-rigth-prices {
+    justify-content: center;
+  }
+
+  .productdisplay-right-size-options {
+    justify-content: center;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .productdisplay-right-category {
+    text-align: center;
+  }
+}

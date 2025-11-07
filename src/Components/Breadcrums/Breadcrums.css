@@ -1,0 +1,29 @@
+/* Breadcrums.css */
+
+.breadcrum {
+  display: flex;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+  gap: 5px; /* space between items */
+  padding: 8px 16px;
+  background-color: #f8f8f8;
+  border-radius: 5px;
+}
+
+.breadcrum img {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+  margin: 0 4px;
+}
+
+.breadcrum > *:not(img) {
+  font-weight: 500;
+}
+
+.breadcrum > *:hover {
+  color: #007BFF; /* optional hover effect */
+  cursor: pointer;
+}

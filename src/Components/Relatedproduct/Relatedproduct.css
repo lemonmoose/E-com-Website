@@ -1,0 +1,107 @@
+.relatedproduct {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 60px 8%;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.relatedproduct h1 {
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #171717;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.relatedproduct hr {
+  width: 120px;
+  height: 3px;
+  background-color: #ff6f61;
+  border: none;
+  margin-bottom: 50px;
+  border-radius: 2px;
+}
+
+/* Product grid */
+.relatedproduct-item {
+  display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+   margin-top: 50px;
+   gap: 30px;
+  
+}
+
+/* Card hover animation */
+.relatedproduct-item > div {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.relatedproduct-item > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Responsive ---------- */
+
+/* Tablets & smaller laptops */
+@media (max-width: 1024px) {
+  .relatedproduct {
+    padding: 50px 5%;
+  }
+
+  .relatedproduct h1 {
+    font-size: 2.2rem;
+  }
+
+  .relatedproduct-item {
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+/* Tablets & large phones */
+@media (max-width: 768px) {
+  .relatedproduct {
+    padding: 40px 5%;
+  }
+
+  .relatedproduct h1 {
+    font-size: 1.8rem;
+  }
+
+  .relatedproduct hr {
+    width: 90px;
+    margin-bottom: 35px;
+  }
+
+  .relatedproduct-item {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .relatedproduct {
+    padding: 30px 4%;
+    gap: 15px;
+  }
+
+  .relatedproduct h1 {
+    font-size: 1.5rem;
+  }
+
+  .relatedproduct hr {
+    width: 70px;
+    margin-bottom: 25px;
+  }
+
+  .relatedproduct-item {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+  }
+}

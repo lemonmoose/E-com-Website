@@ -1,0 +1,248 @@
+/* ====================== Cart Container ====================== */
+.cartitems {
+  width: 90%;
+  margin: 80px auto;
+  font-family: 'Poppins', sans-serif;
+  color: #111;
+}
+
+/* Divider line */
+.cartitems hr {
+  height: 2px;
+  background: #e5e5e5;
+  border: 0;
+  margin: 10px 0;
+}
+
+/* ====================== Header Row ====================== */
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr 1fr 1fr 0.6fr;
+  align-items: center;
+  text-align: center;
+  padding: 15px 0;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+  color: #333;
+}
+
+/* ====================== Individual Cart Row ====================== */
+.cartitems-format {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1fr 1fr 1fr 0.6fr;
+  align-items: center;
+  text-align: center;
+  padding: 20px 0;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.cartitems-format:hover {
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ====================== Product Image ====================== */
+.cartitems-product-icon {
+  width: 90px;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+/* ====================== Quantity Box ====================== */
+.cartitems-quantity {
+  background-color: #f3f3f3;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #000;
+  cursor: default;
+  text-align: center;
+  min-width: 40px;
+  outline: none;
+  user-select: none;
+}
+
+.cartitems-quantity:hover {
+  border-color: grey;  
+  background-color: #f9f9f9;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ====================== Promo Code Section ====================== */
+.cartitems-promocode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 520px;
+  margin: 25px auto;
+  padding: 15px 20px;
+  background-color: #fff;
+  border: 1.5px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.cartitems-promocode:hover {
+  border-color: #b3b3b3;
+  background-color: #f7f7f7;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.cartitems-promocode input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.cartitems-promocode input:focus {
+  border-color: #333;
+  background-color: #fff;
+}
+
+.cartitems-promocode button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #ffb347, #ffcc33);
+  border: none;
+  color: #111;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cartitems-promocode button:hover {
+  background: linear-gradient(90deg, #ffcc33, #ffb347);
+  transform: scale(1.05);
+}
+
+/* ====================== Remove Icon ====================== */
+.cartitems-remove-icon {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  margin: 0 auto;
+}
+
+.cartitems-remove-icon:hover {
+  transform: scale(1.3) rotate(-10deg);
+  filter: brightness(0.7);
+}
+
+/* ====================== Subtotal Section ====================== */
+.cartitems-total {
+  background: linear-gradient(90deg, #fffbea, #fff7d6);
+  border: 1px solid #ffe58f;
+  border-radius: 12px;
+  padding: 25px;
+  margin-top: 40px;
+  text-align: right;
+}
+
+.cartitems-total h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.cartitems-total-text {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* ====================== Checkout Button ====================== */
+.cartitems-checkout-btn {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  color: #111;
+  padding: 12px 25px;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.cartitems-checkout-btn:hover {
+  background-color: #f7ca00;
+  transform: scale(1.05);
+}
+
+/* ====================== Responsive (Tablet & Mobile) ====================== */
+@media (max-width: 900px) {
+  .cartitems-format-main,
+  .cartitems-format {
+    grid-template-columns: 1fr 2fr 1fr 1fr 0.6fr; /* keep remove icon visible */
+    gap: 10px;
+  }
+
+  .cartitems {
+    margin: 40px auto;
+  }
+
+  .cartitems-product-icon {
+    width: 60px;
+  }
+
+  .cartitems-checkout-btn {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .cartitems-promocode {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Adjust remove icon size for tablet view */
+  .cartitems-remove-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ====================== Mobile screens ====================== */
+@media (max-width: 500px) {
+  .cartitems {
+    width: 95%;
+    margin: 30px auto;
+  }
+
+  .cartitems-format-main,
+  .cartitems-format {
+    grid-template-columns: 1fr 1.5fr 1fr 0.6fr;
+  }
+
+  .cartitems-format p {
+    font-size: 13px;
+  }
+
+  .cartitems-promocode input {
+    width: 100%;
+  }
+
+  /* Smaller remove icon and hover adjustment for mobile */
+  .cartitems-remove-icon {
+    width: 20px;
+    height: 20px;
+    transition: transform 0.15s ease, filter 0.15s ease;
+  }
+
+  .cartitems-remove-icon:hover {
+    transform: scale(1.15);
+    filter: brightness(0.8);
+  }
+}
